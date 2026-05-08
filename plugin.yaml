@@ -1,0 +1,15 @@
+name: sensememory
+version: 0.1.0
+description: "Sovereign encrypted memory for Hermes Agent — store key/value pairs and journal entries on Nostr relays, encrypted to the agent's own keypair. Six async tools. Identity from NOSTRKEY_NSEC or NOSTRKEY_IDENTITY_FILE+NOSTRKEY_PASSPHRASE; relay URLs from MEMORY_RELAY_URLS env."
+author: Humanjava Enterprises
+kind: backend
+platforms:
+  - linux
+  - macos
+provides_tools:
+  - memory_remember
+  - memory_recall
+  - memory_recall_all
+  - memory_forget
+  - memory_journal
+  - memory_recent
